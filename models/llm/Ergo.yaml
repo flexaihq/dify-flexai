@@ -1,6 +1,6 @@
-model: Qwen3-30B-A3B-Thinking-2507-FP8
+model: Ergo
 label:
-  en_US: Qwen 3 30B Thinking
+  en_US: Ergo
 model_type: llm
 features:
   - agent-thought
@@ -9,7 +9,7 @@ features:
   - stream-tool-call
 model_properties:
   mode: chat
-  context_size: 262144
+  context_size: 1048576
 parameter_rules:
   - name: temperature
     use_template: temperature
@@ -26,7 +26,7 @@ parameter_rules:
       - text
       - json_object
 pricing:
-  input: "0.2"
-  output: "2.4"
+  input: "0.85"
+  output: "2.65"
   unit: "0.000001"
   currency: USD

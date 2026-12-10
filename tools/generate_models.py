@@ -112,6 +112,10 @@ def main():
             (EMB_DIR / f"{m['id']}.yaml").write_text(emb_yaml(m))
             continue
         p = probe.get(m["id"])
+        if p and isinstance(p.get("chat"), str) and "Error code: 400" in p["chat"]:
+            # The server refuses chat for this model (e.g. a moderation model),
+            # so it is not a chat model and its other probes say nothing.
+            continue
         if p and isinstance(p.get("vision"), str):
             raise SystemExit(f"{m['id']}: the vision probe errored ({p['vision']}); re-run tools/probe.py")
         if not p:
