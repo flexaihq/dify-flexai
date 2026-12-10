@@ -27,7 +27,7 @@ parameter_rules:
       - text
       - json_object
 pricing:
-  input: "0.08"
-  output: "0.605"
+  input: "0.045"
+  output: "0.27"
   unit: "0.000001"
   currency: USD

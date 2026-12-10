@@ -1,6 +1,19 @@
 [
  {
+  "id": "DeepSeek-V4.1-Flash-1017",
+  "chat": true,
+  "tool_calls": 2,
+  "stream_tool": true,
+  "vision": true
+ },
+ {
   "id": "DeepSeek-V4-Flash-0731",
+  "chat": true,
+  "tool_calls": 2,
+  "stream_tool": true
+ },
+ {
+  "id": "Ergo",
   "chat": true,
   "tool_calls": 2,
   "stream_tool": true
@@ -11,12 +24,6 @@
   "tool_calls": 2,
   "stream_tool": true,
   "vision": true
- },
- {
-  "id": "GLM-4.5-Air-FP8",
-  "chat": true,
-  "tool_calls": 2,
-  "stream_tool": true
  },
  {
   "id": "GLM-5.2",
@@ -38,12 +45,6 @@
   "stream_tool": true
  },
  {
-  "id": "gpt-oss-20b",
-  "chat": true,
-  "tool_calls": 1,
-  "stream_tool": true
- },
- {
   "id": "Meta-Llama-3.1-8B-Instruct-FP8",
   "chat": true,
   "tool_calls": 2,
@@ -54,6 +55,27 @@
   "chat": true,
   "tool_calls": 2,
   "stream_tool": true
+ },
+ {
+  "id": "Llama-Guard-4-12B",
+  "chat": "ERR Error code: 400 - Model 'Llama-Guard-4-12B' is a moderation model. Use POST /v1/",
+  "tool_calls": "ERR Error code: 400 - Model 'Llama-Guard-4-12B' is a moderation model. Use POST /v1/",
+  "stream_tool": "ERR Error code: 400 - Model 'Llama-Guard-4-12B' is a moderation model. Use POST /v1/",
+  "vision": "ERR Error code: 400 - Model 'Llama-Guard-4-12B' is a moderation model. Use POST /v1/"
+ },
+ {
+  "id": "MiMo-V2.6-Flash-RL",
+  "chat": true,
+  "tool_calls": 2,
+  "stream_tool": true,
+  "vision": true
+ },
+ {
+  "id": "MiniMax-M3.1-Flash",
+  "chat": true,
+  "tool_calls": 2,
+  "stream_tool": true,
+  "vision": true
  },
  {
   "id": "Mistral-Nemo-Instruct-2407-FP8",
@@ -77,8 +99,8 @@
  {
   "id": "PaddleOCR-VL",
   "chat": true,
-  "tool_calls": "ERR Error code: 400 - {'error': {'message': '\"auto\" tool choice requires --enable-au",
-  "stream_tool": "ERR Error code: 400 - {'error': {'message': '\"auto\" tool choice requires --enable-au",
+  "tool_calls": "ERR Error code: 400 - \"auto\" tool choice requires --enable-auto-tool-choice and --to",
+  "stream_tool": "ERR Error code: 400 - \"auto\" tool choice requires --enable-auto-tool-choice and --to",
   "vision": false
  },
  {
@@ -103,7 +125,7 @@
   "vision": true
  },
  {
-  "id": "Qwen3.8-Flash-Next",
+  "id": "Qwen4-35B-A3B",
   "chat": true,
   "tool_calls": 2,
   "stream_tool": true,
@@ -124,33 +146,6 @@
  },
  {
   "id": "Qwen3.6-35B-A3B-FP8",
-  "chat": true,
-  "tool_calls": 2,
-  "stream_tool": true,
-  "vision": true
- },
- {
-  "id": "Qwen3-30B-A3B-Thinking-2507-FP8",
-  "chat": true,
-  "tool_calls": 2,
-  "stream_tool": true
- },
- {
-  "id": "DeepSeek-V4.1-Flash-1017",
-  "chat": true,
-  "tool_calls": 2,
-  "stream_tool": true,
-  "vision": true
- },
- {
-  "id": "MiMo-V2.6-Flash-RL",
-  "chat": true,
-  "tool_calls": 2,
-  "stream_tool": true,
-  "vision": true
- },
- {
-  "id": "MiniMax-M3.1-Flash",
   "chat": true,
   "tool_calls": 2,
   "stream_tool": true,
